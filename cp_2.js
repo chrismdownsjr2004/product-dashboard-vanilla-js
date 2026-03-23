@@ -41,6 +41,7 @@ function displayProducts(products) {
   const container = document.querySelector("#product-container");
   container.innerHTML = "";
   const firstFive = products.slice(0, 5);
+
   firstFive.forEach(function (product) {
     const name = product.fields.name;
     const image = product.fields.images[0].url;
